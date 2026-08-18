@@ -5,7 +5,7 @@ const certificate = [
     {
         name: "Smart Bengal Hackathon",
         link: "https://drive.google.com/file/d/1usXSNGuEu6tq7BxGgCiBVmkZ8kYgeq11/view?usp=drive_link",
-         icon: "🏆",
+        icon: "🏆",
     },
     {
         name: "EDCT Best Paper 2025",
